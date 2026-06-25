@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coxhill.github.io/water-damage-san-marcos/sitemap.xml
